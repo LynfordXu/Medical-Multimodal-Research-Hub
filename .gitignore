@@ -1,0 +1,14 @@
+# Local research workspace
+/.research/
+/.tmp/
+
+# Local agent configuration
+/.agents/
+AGENTS.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

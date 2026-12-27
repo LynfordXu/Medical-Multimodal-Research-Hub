@@ -1,8 +1,10 @@
 # Medical Multimodal Research Hub
 
-MICCAI & ISBI 2025–2026 医学多模态研究专题索引 · Tutorial
+**[多模态损失函数](loss/README.md)** · [按公式查找](loss/records/loss_taxonomy.md#按数学机制查找) · [按论文查找](loss/records/loss_taxonomy.md#按论文查找)
 
-本文件包括 Tutorial 专题与研究方向分级。报告人主页、Slides 将在后续补充。
+## MICCAI & ISBI 2025–2026 医学多模态研究专题索引 · Tutorial
+
+本文件包括 Tutorial 专题与研究方向分级。五个 Tutorial 的讲者主页、Slides、视频和材料仓库已按来源级别与核验状态整理至[资源附录](archive/tutorial-resources.md)。
 
 **范围：** MICCAI / ISBI 2025–2026；当前收录 **5** 条 Tutorial 专题（A **2**、B **2**、C **1**）。这是筛选后的研究资源清单，不是会议的全部活动。
 
@@ -71,4 +73,4 @@ MICCAI & ISBI 2025–2026 医学多模态研究专题索引 · Tutorial
 
 - Tutorial 按独立活动收录，相关 Workshop 与 Challenge 见归档。
 - 个别条目目前仅有会议官方目录、专题简介或标题级证据，尚未完整核查全部议程；相关性分级可随新增一手资料进一步调整。
-- 完整日程、讲者主页、Slides、视频及其他状态信息计划移至独立附录，本表仅保留专题入口、分级及核心判定依据。
+- 完整日程、讲者主页、Slides、视频及其他状态信息见[资源附录](archive/tutorial-resources.md)，本表保留专题入口、分级及核心判定依据。
