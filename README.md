@@ -1,6 +1,6 @@
 # Medical Multimodal Research Hub
 
-**[多模态损失函数](loss/README.md)** · [按公式查找](loss/records/loss_taxonomy.md#按数学机制查找) · [按论文查找](loss/records/loss_taxonomy.md#按论文查找)
+**[多模态损失函数](loss/README.md)** · [按公式查找](loss/records/loss_taxonomy.md#按数学机制查找) · [参考文献](loss/references.md) · [BibTeX](loss/references.bib) · [按论文查找](loss/records/loss_taxonomy.md#按论文查找)
 
 ## MICCAI & ISBI 2025–2026 医学多模态研究专题索引 · Tutorial
 

@@ -2,7 +2,7 @@
 
 医学多模态学习中的训练目标与优化方法。主表优先收录 2025–2026 年顶刊顶会原创研究，早期工作用于追溯方法来源。方向表按主要贡献分组；`Loss Function`、`Loss Weighting`、`Data Augmentation`、`Sampling Strategy`、`Forward Intervention`、`Gradient Manipulation`、`Optimization Strategy` 与 `Training Strategy` 作为交叉标签，避免把采样、前向或梯度操作误计为新的标量损失。
 
-[按论文查找](records/loss_taxonomy.md#按论文查找) · [按公式查找](records/loss_taxonomy.md#按数学机制查找)
+[按论文查找](records/loss_taxonomy.md#按论文查找) · [按公式查找](records/loss_taxonomy.md#按数学机制查找) · [参考文献](references.md) · [BibTeX](references.bib)
 
 ## 研究方向
 
